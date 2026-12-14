@@ -4,39 +4,73 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="CSA30203 Individual E-Portfolio: Secure Software Developer">
+  <meta name="theme-color" content="#0b1120">
   <title>Individual E-Portfolio | CSA30203</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <!-- Replace every [TODO: ...] and remove its <span class="todo"> wrapper. -->
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#content">Skip to content</a>
 
-  <nav class="navbar" aria-label="Portfolio sections">
-    <div class="container nav-inner">
-      <a class="brand" href="#top">E-Portfolio</a>
-      <ul>
-        <li><a href="#a">a. Background</a></li>
-        <li><a href="#b">b. Careers</a></li>
-        <li><a href="#c">c. Selected Career</a></li>
-        <li><a href="#d">d. Future</a></li>
-        <li><a href="#e">e. Skills &amp; Gaps</a></li>
-        <li><a href="#f">f. Plan</a></li>
-        <li><a href="#g">g. Reflection</a></li>
-        <li><a href="#h">h. Evidence</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <header class="hero" id="top">
-    <div class="container">
-      <p class="course">CSA30203 Special Topics in Computer Network Security</p>
-      <h1>Individual E-Portfolio</h1>
-      <p class="student"><span class="todo">[TODO: Your Full Name &amp; Matric No.]</span></p>
-      <p class="badge">Target Career: Secure Software Developer</p>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">CSA30203 <span aria-hidden="true">•</span> E-PORTFOLIO</a>
+      <nav class="quick-links" aria-label="Quick links">
+        <!-- TODO: replace with your repository URL -->
+        <a href="https://github.com/YOUR-USERNAME/YOUR-REPOSITORY" target="_blank" rel="noopener">GitHub Repo</a>
+        <a href="evidence/cv.pdf" target="_blank" rel="noopener">CV PDF</a>
+      </nav>
     </div>
   </header>
 
-  <main id="main">
+  <div class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="course-badge">CSA30203 Special Topics in Computer Network Security</p>
+        <p class="eyebrow">Individual E-Portfolio</p>
+        <h1><span class="todo">[TODO: Your Full Name &amp; Matric No.]</span></h1>
+        <p class="intro">I am a computing student interested in building software that is secure by design. This portfolio maps my path towards secure development, from my current skills to the gaps I plan to close.</p>
+        <p class="career-pill">Target Career: <strong>Secure Software Developer</strong></p>
+      </div>
+
+      <aside class="snapshot" aria-labelledby="snapshot-title">
+        <h2 id="snapshot-title">Profile Snapshot</h2>
+        <dl>
+          <dt>Academic Status</dt>
+          <dd>Computing student<br><span class="todo">[TODO: Programme, year and semester]</span></dd>
+          <dt>Core Tech Stack</dt>
+          <dd>
+            <ul class="stack">
+              <li>HTML/CSS/JS</li>
+              <li>PHP/Laravel</li>
+              <li>MySQL/Firebase</li>
+            </ul>
+          </dd>
+          <dt>Collaboration Status</dt>
+          <dd class="status"><span class="dot" aria-hidden="true"></span> Open to collaboration and internships</dd>
+        </dl>
+        <div class="actions">
+          <a class="button" href="#h">View Evidence</a>
+          <a class="button ghost" href="evidence/cv.pdf" target="_blank" rel="noopener">Open CV</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="tabbar">
+    <div class="container">
+      <div class="tabs" role="tablist" aria-label="Portfolio sections">
+        <button type="button" class="tab" role="tab" id="tab-background-button" aria-controls="tab-background" aria-selected="true">a. Background</button>
+        <button type="button" class="tab" role="tab" id="tab-career-button" aria-controls="tab-career" aria-selected="false">b–d. Career &amp; Future</button>
+        <button type="button" class="tab" role="tab" id="tab-skills-button" aria-controls="tab-skills" aria-selected="false">e–f. Skills &amp; Plan</button>
+        <button type="button" class="tab" role="tab" id="tab-reflection-button" aria-controls="tab-reflection" aria-selected="false">g. Reflection</button>
+        <button type="button" class="tab" role="tab" id="tab-evidence-button" aria-controls="tab-evidence" aria-selected="false">h. Evidence &amp; Refs</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="content">
+  <div class="panel" role="tabpanel" id="tab-background" aria-labelledby="tab-background-button">
     <section id="a" aria-labelledby="a-title">
       <div class="container">
         <h2 id="a-title"><span class="section-letter">a)</span> My Academic Background, Interests and Career Direction</h2>
@@ -81,7 +115,14 @@
         </div>
       </div>
     </section>
+  </div>
 
+  <div class="panel" role="tabpanel" id="tab-career" aria-labelledby="tab-career-button">
+    <nav class="container jump" aria-label="Sections in this tab">
+      <a href="#b">b) Career Exploration</a>
+      <a href="#c">c) Selected Career</a>
+      <a href="#d">d) Future Prospects</a>
+    </nav>
     <section id="b" aria-labelledby="b-title">
       <div class="container">
         <h2 id="b-title"><span class="section-letter">b)</span> Career Exploration</h2>
@@ -148,7 +189,6 @@
         <p class="note">Summaries are general. Compare them with your three job advertisements in <a href="#h">Section h</a>.</p>
       </div>
     </section>
-
     <section id="c" aria-labelledby="c-title">
       <div class="container">
         <h2 id="c-title"><span class="section-letter">c)</span> My Selected Career and Its Relevance to Network Security</h2>
@@ -200,7 +240,6 @@
         </div>
       </div>
     </section>
-
     <section id="d" aria-labelledby="d-title">
       <div class="container">
         <h2 id="d-title"><span class="section-letter">d)</span> Future Prospects and Emerging Developments</h2>
@@ -234,7 +273,13 @@
         </div>
       </div>
     </section>
+  </div>
 
+  <div class="panel" role="tabpanel" id="tab-skills" aria-labelledby="tab-skills-button">
+    <nav class="container jump" aria-label="Sections in this tab">
+      <a href="#e">e) Skills &amp; Gaps</a>
+      <a href="#f">f) Development Plan</a>
+    </nav>
     <section id="e" aria-labelledby="e-title">
       <div class="container">
         <h2 id="e-title"><span class="section-letter">e)</span> My Transferable Skills and Competency Gaps</h2>
@@ -249,7 +294,7 @@
           <li>Self-learning</li>
         </ul>
         <p class="note"><span class="todo">[TODO: Keep only the skills you can support with evidence]</span></p>
-        <div class="table-wrap">
+        <div class="table-wrap" tabindex="0">
           <table>
             <caption>Competency gap analysis</caption>
             <thead>
@@ -303,7 +348,6 @@
         </div>
       </div>
     </section>
-
     <section id="f" aria-labelledby="f-title">
       <div class="container">
         <h2 id="f-title"><span class="section-letter">f)</span> My Personal Career Development Plan</h2>
@@ -333,7 +377,7 @@
             <p>Join security events, workshops or capture-the-flag (CTF) games. <span class="todo">[TODO: Club or community you will actually join]</span></p>
           </article>
         </div>
-        <div class="table-wrap">
+        <div class="table-wrap" tabindex="0">
           <table>
             <caption>Development timeline</caption>
             <thead>
@@ -381,7 +425,9 @@
         </div>
       </div>
     </section>
+  </div>
 
+  <div class="panel" role="tabpanel" id="tab-reflection" aria-labelledby="tab-reflection-button">
     <section id="g" aria-labelledby="g-title">
       <div class="container">
         <h2 id="g-title"><span class="section-letter">g)</span> Personal Reflection</h2>
@@ -409,7 +455,9 @@
         </ol>
       </div>
     </section>
+  </div>
 
+  <div class="panel" role="tabpanel" id="tab-evidence" aria-labelledby="tab-evidence-button">
     <section id="h" aria-labelledby="h-title">
       <div class="container">
         <h2 id="h-title"><span class="section-letter">h)</span> Supporting Evidence and References</h2>
@@ -497,6 +545,7 @@
         </div>
       </div>
     </section>
+  </div>
 
   </main>
 
@@ -506,5 +555,69 @@
       <p><a href="#top">Back to top</a></p>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+      var panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+
+      function show(id) {
+        tabs.forEach(function (tab) {
+          var on = tab.getAttribute('aria-controls') === id;
+          tab.setAttribute('aria-selected', on);
+          tab.tabIndex = on ? 0 : -1;
+          if (on) {
+            var list = tab.parentElement;
+            list.scrollLeft = tab.offsetLeft - (list.clientWidth - tab.offsetWidth) / 2;
+          }
+        });
+        panels.forEach(function (panel) { panel.hidden = panel.id !== id; });
+      }
+
+      /* Opens the tab that holds the linked element, e.g. #e or #references */
+      function openHash(hash) {
+        var target = hash && document.getElementById(hash.slice(1));
+        var panel = target && target.closest('[role="tabpanel"]');
+        if (!panel) return;
+        show(panel.id);
+        target.scrollIntoView();
+      }
+
+      tabs.forEach(function (tab, i) {
+        tab.addEventListener('click', function () {
+          var id = tab.getAttribute('aria-controls');
+          show(id);
+          history.replaceState(null, '', '#' + id);
+          document.getElementById('content').scrollIntoView();
+        });
+        tab.addEventListener('keydown', function (event) {
+          var next = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[event.key];
+          if (next === undefined) return;
+          event.preventDefault();
+          var target = tabs[(next + tabs.length) % tabs.length];
+          target.focus();
+          target.click();
+        });
+      });
+
+      document.addEventListener('click', function (event) {
+        var link = event.target.closest('a[href^="#"]');
+        if (!link) return;
+        var hash = link.getAttribute('href');
+        var target = document.getElementById(hash.slice(1));
+        if (!target || !target.closest('[role="tabpanel"]')) return;
+        event.preventDefault();
+        history.pushState(null, '', hash);
+        openHash(hash);
+      });
+
+      window.addEventListener('popstate', function () {
+        if (location.hash) openHash(location.hash); else show(panels[0].id);
+      });
+
+      show(panels[0].id);
+      openHash(location.hash);
+    })();
+  </script>
 </body>
 </html>

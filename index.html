@@ -4,20 +4,25 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="CSA30203 Individual E-Portfolio: Secure Software Developer">
-  <meta name="theme-color" content="#0b1120">
+  <meta name="theme-color" content="#000000">
   <title>Individual E-Portfolio | CSA30203</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
   <!-- Replace every [TODO: ...] and remove its <span class="todo"> wrapper. -->
   <a class="skip-link" href="#content">Skip to content</a>
 
+  <canvas id="matrixCanvas" aria-hidden="true"></canvas>
+
   <header class="topbar">
     <div class="container topbar-inner">
-      <a class="brand" href="#top">CSA30203 <span aria-hidden="true">•</span> E-PORTFOLIO</a>
-      <nav class="quick-links" aria-label="Quick links">
-        <!-- When ready: <a href="PASTE-REPO-URL" target="_blank" rel="noopener">GitHub Repo</a> -->
-        <span class="todo">[TODO: repo link]</span>
+      <a class="brand" href="#top"><span aria-hidden="true">{</span>E-Portfolio<span aria-hidden="true">}</span></a>
+      <nav class="quick-links" aria-label="Main">
+        <a href="#top">Home</a>
+        <a href="#h">Evidence</a>
         <a href="evidence/cv.pdf" target="_blank" rel="noopener">CV PDF</a>
       </nav>
     </div>
@@ -27,34 +32,40 @@
     <div class="container hero-grid">
       <div class="hero-text">
         <p class="course-badge">CSA30203 Special Topics in Computer Network Security</p>
-        <p class="eyebrow">Individual E-Portfolio</p>
+        <p class="hello">Hello, it's me</p>
         <h1><span class="todo">[TODO: Your Full Name &amp; Matric No.]</span></h1>
+        <p class="typing">My focus: <span id="typed" aria-hidden="true">Secure Software Development</span><span class="sr-only">Secure software development, access control and APIs, network security and IoT security</span></p>
         <p class="intro">I am a computing student working with HTML, CSS, JavaScript, PHP/Laravel and MySQL/Firebase. My target is secure software development, and this portfolio sets out the gaps I plan to close.</p>
         <p class="career-pill">Target Career: <strong>Secure Software Developer</strong></p>
+        <div class="actions">
+          <a class="button" href="evidence/cv.pdf" download>Download CV</a>
+          <a class="button ghost" href="#h">View Evidence</a>
+          <!-- When ready: <a class="button ghost" href="PASTE-REPO-URL" target="_blank" rel="noopener">GitHub Repo</a> -->
+          <span class="button pending">[TODO: add link] GitHub Repo</span>
+        </div>
       </div>
 
-      <aside class="snapshot" aria-labelledby="snapshot-title">
-        <h2 id="snapshot-title">Profile Snapshot</h2>
-        <dl>
-          <dt>Academic Status</dt>
-          <dd>Computing student<br><span class="todo">[TODO: Programme, year and semester]</span></dd>
-          <dt>Core Tech Stack</dt>
-          <dd>
-            <ul class="stack">
-              <li>HTML/CSS/JS</li>
-              <li>PHP/Laravel</li>
-              <li>MySQL/Firebase</li>
-            </ul>
-          </dd>
-          <dt>Collaboration Status</dt>
-          <dd class="status"><span class="dot" aria-hidden="true"></span> Open to internships <span class="todo">[TODO: confirm]</span></dd>
-        </dl>
-        <div class="actions">
-          <a class="button" href="#h">View Evidence</a>
-          <a class="button ghost" href="evidence/cv.pdf" target="_blank" rel="noopener">Open CV</a>
-        </div>
-      </aside>
+      <div class="orb" aria-hidden="true">
+        <span class="ring"></span>
+        <span class="ring blur"></span>
+        <span class="core">&lt;/&gt;<small>CSA30203</small></span>
+      </div>
     </div>
+
+    <aside class="container snapshot" aria-label="Profile Snapshot">
+      <div>
+        <h2>Academic Status</h2>
+        <p>Computing student<br><span class="todo">[TODO: Programme, year and semester]</span></p>
+      </div>
+      <div>
+        <h2>Core Tech Stack</h2>
+        <ul class="stack"><li>HTML/CSS/JS</li><li>PHP/Laravel</li><li>MySQL/Firebase</li></ul>
+      </div>
+      <div>
+        <h2>Collaboration Status</h2>
+        <p class="status"><span class="dot" aria-hidden="true"></span> Open to internships <span class="todo">[TODO: confirm]</span></p>
+      </div>
+    </aside>
   </div>
 
   <div class="tabbar">
@@ -584,7 +595,7 @@
         </div>
         <div class="card declaration">
           <h3>AI Use Declaration</h3>
-          <p>I used Claude (Anthropic) to build the page layout and code, draft the general career and security descriptions, propose the gap and action plan, and find references. <span class="todo">[TODO: What you checked, changed and wrote yourself]</span></p>
+          <p>I used Claude (Anthropic) to build the page layout and code, draft the general career and security descriptions, propose the gap and action plan, and find references. The visual style is adapted from the Ethical-Hacker-Portfolio-template. <span class="todo">[TODO: What you checked, changed and wrote yourself]</span></p>
         </div>
       </div>
     </section>
@@ -599,81 +610,8 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      var tabs = Array.from(document.querySelectorAll('[role="tab"]'));
-      var panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
-
-      function show(id) {
-        tabs.forEach(function (tab) {
-          var on = tab.getAttribute('aria-controls') === id;
-          tab.setAttribute('aria-selected', on);
-          tab.tabIndex = on ? 0 : -1;
-          if (on) {
-            var list = tab.parentElement;
-            list.scrollLeft = tab.offsetLeft - (list.clientWidth - tab.offsetWidth) / 2;
-          }
-        });
-        panels.forEach(function (panel) { panel.hidden = panel.id !== id; });
-      }
-
-      /* Opens the tab that holds the linked element, e.g. #e or #references */
-      function openHash(hash) {
-        var target = hash && document.getElementById(hash.slice(1));
-        var panel = target && target.closest('[role="tabpanel"]');
-        if (!panel) return;
-        show(panel.id);
-        target.scrollIntoView();
-      }
-
-      tabs.forEach(function (tab, i) {
-        tab.addEventListener('click', function () {
-          var id = tab.getAttribute('aria-controls');
-          show(id);
-          history.replaceState(null, '', '#' + id);
-          document.getElementById('content').scrollIntoView();
-        });
-        tab.addEventListener('keydown', function (event) {
-          var next = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[event.key];
-          if (next === undefined) return;
-          event.preventDefault();
-          var target = tabs[(next + tabs.length) % tabs.length];
-          target.focus();
-          target.click();
-        });
-      });
-
-      document.addEventListener('click', function (event) {
-        var link = event.target.closest('a[href^="#"]');
-        if (!link) return;
-        var hash = link.getAttribute('href');
-        var target = document.getElementById(hash.slice(1));
-        if (!target || !target.closest('[role="tabpanel"]')) return;
-        event.preventDefault();
-        history.pushState(null, '', hash);
-        openHash(hash);
-      });
-
-      window.addEventListener('popstate', function () {
-        if (location.hash) openHash(location.hash); else show(panels[0].id);
-      });
-
-      /* Shows a labelled placeholder until the evidence file is uploaded */
-      document.querySelectorAll('.thumb img').forEach(function (img) {
-        function missing() {
-          var note = document.createElement('span');
-          note.className = 'todo';
-          note.textContent = '[TODO: add ' + img.getAttribute('src') + ']';
-          img.parentElement.removeAttribute('href');
-          img.replaceWith(note);
-        }
-        if (img.complete && img.getAttribute('src') && img.naturalWidth === 0 && img.loading !== 'lazy') missing();
-        else img.addEventListener('error', missing);
-      });
-
-      show(panels[0].id);
-      openHash(location.hash);
-    })();
-  </script>
+  <script src="JAVASCRIPT/matrix.js"></script>
+  <script src="JAVASCRIPT/typing.js"></script>
+  <script src="JAVASCRIPT/tabs.js"></script>
 </body>
 </html>

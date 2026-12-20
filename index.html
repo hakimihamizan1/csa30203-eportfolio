@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CSA30203 Individual E-Portfolio: Secure Software Developer">
+  <meta name="theme-color" content="#000000">
+  <title>Individual E-Portfolio | CSA30203</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <canvas id="matrixCanvas" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top"><span aria-hidden="true">{</span>E-Portfolio<span aria-hidden="true">}</span></a>
+      <nav class="quick-links" aria-label="Main">
+        <a href="#top">Home</a>
+        <a href="#h">Evidence</a>
+        <a href="evidence/cv.pdf" target="_blank" rel="noopener">CV PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="course-badge">CSA30203 Special Topics in Computer Network Security</p>
+        <p class="hello">Hello, it's me</p>
+        <h1>MUHAMMAD HAKIMI BIN HAMIZAN · 081961</h1>
+        <p class="typing">My focus: <span id="typed" aria-hidden="true">Secure Software Development</span><span class="sr-only">Secure software development, access control and APIs, network security and IoT security</span></p>
+        <p class="intro">I am a computing student working with HTML, CSS, JavaScript, PHP/Laravel and MySQL/Firebase. My target is secure software development, and this portfolio sets out the gaps I plan to close.</p>
+        <p class="career-pill">Target Career: <strong>Secure Software Developer</strong></p>
+        <div class="actions">
+          <a class="button" href="evidence/cv.pdf" target="_blank" rel="noopener">Download CV</a>
+          <a class="button ghost" href="#h">View Evidence</a>
+          <a class="button ghost" href="https://github.com/hakimihamizan1/csa30203-eportfolio" target="_blank" rel="noopener">GitHub Repo</a>
+        </div>
+      </div>
+
+      <div class="orb" aria-hidden="true">
+        <span class="ring"></span>
+        <span class="ring blur"></span>
+        <span class="core"><img src="evidence/profile.jpg" alt="Muhammad Hakimi bin Hamizan" class="profile-photo"></span>
+      </div>
+    </div>
+
+    <aside class="container snapshot" aria-label="Profile Snapshot">
+      <div>
+        <h2>Academic Status</h2>
+        <p>Computing student<br>Bachelor of Computer Science (Internet Computing) with Honours, Year 3 Semester 1</p>
+      </div>
+      <div>
+        <h2>Core Tech Stack</h2>
+        <ul class="stack"><li>HTML/CSS/JS</li><li>PHP/Laravel</li><li>MySQL/Firebase</li></ul>
+      </div>
+      <div>
+        <h2>Collaboration Status</h2>
+        <p class="status"><span class="dot" aria-hidden="true"></span> Open to internships — industrial training date not fixed yet</p>
+      </div>
+    </aside>
+  </div>
+
+  <div class="tabbar">
+    <div class="container">
+      <div class="tabs" role="tablist" aria-label="Portfolio sections">
+        <button type="button" class="tab" role="tab" id="tab-background-button" aria-controls="tab-background" aria-selected="true">Background</button>
+        <button type="button" class="tab" role="tab" id="tab-career-button" aria-controls="tab-career" aria-selected="false">Career &amp; Future</button>
+        <button type="button" class="tab" role="tab" id="tab-skills-button" aria-controls="tab-skills" aria-selected="false">Skills &amp; Plan</button>
+        <button type="button" class="tab" role="tab" id="tab-reflection-button" aria-controls="tab-reflection" aria-selected="false">Reflection</button>
+        <button type="button" class="tab" role="tab" id="tab-evidence-button" aria-controls="tab-evidence" aria-selected="false">Evidence &amp; Refs</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="content">
+  <div class="panel" role="tabpanel" id="tab-background" aria-labelledby="tab-background-button">
+    <section id="a" aria-labelledby="a-title">
+      <div class="container">
+        <h2 id="a-title">My Academic Background, Interests and Career Direction</h2>
+        <div class="grid two">
+          <article class="card">
+            <h3>Professional Introduction</h3>
+            <p>I am a computing student interested in building software that is secure by design. I am Muhammad Hakimi bin Hamizan, a third-year student in Semester 1 of the Bachelor of Computer Science (Internet Computing) with Honours at UniSZA. I have experience building a website for my mother's friend who wanted to sell her products online, and I received RM200 for completing it. I am interested in IoT and secure software because the final result looks interesting and impressive to me, but I realise that a website or system that is fully functional is not enough on its own to protect user data.</p>
+          </article>
+          <article class="card">
+            <h3>Current Academic Background</h3>
+            <ul>
+              <li><strong>Programme:</strong> DC33 Bachelor of Computer Science (Internet Computing) with Honours</li>
+              <li><strong>Institution:</strong> Faculty of Informatics and Computing, UniSZA</li>
+              <li><strong>Year / semester:</strong> Year 3, Semester 1</li>
+              <li><strong>Relevant courses:</strong> Programming, databases, networking, network security, distributed systems, operating systems and Internet of Things, among others</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Computing Areas of Interest</h3>
+            <ul>
+              <li>Software and web development</li>
+              <li>Application and API security</li>
+              <li>Computer network security</li>
+              <li>IoT security, through my final year project</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Existing Technical &amp; Personal Skills</h3>
+            <p class="label">Technical</p>
+            <p>HTML, CSS, JavaScript, PHP/Laravel, MySQL, Firebase, Flutter and Arduino IDE at a basic to intermediate level, using VS Code and NetBeans as my editors.</p>
+            <p class="label">Personal</p>
+            <p>Problem solving, teamwork and communication. For example, in university group assignments I divide tasks among group members, and when a code error comes up during a class project or a client's website, I work through the problem in an organised way until it is solved.</p>
+          </article>
+          <article class="card">
+            <h3>Type of Work Interest</h3>
+            <p>I am drawn to work that involves designing, building and protecting applications. I can work in a team or individually, preferably in the front-end area. I am most interested in technology and software companies, organisations that build websites or applications, and industries related to secure software development.</p>
+          </article>
+          <article class="card">
+            <h3>Initial Career Aspiration</h3>
+            <p>My initial aspiration is to become a Secure Software Developer. In one year, I hope to work as a Junior Software Developer or Web Developer who understands the basics of secure code. In five years, I want to improve my expertise in my chosen field, especially in planning systems smarter and protecting web applications and networks from cyberattacks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="panel" role="tabpanel" id="tab-career" aria-labelledby="tab-career-button">
+    <nav class="container jump" aria-label="Sections in this tab">
+      <a href="#b">Career Exploration</a>
+      <a href="#c">Selected Career</a>
+      <a href="#d">Future Prospects</a>
+    </nav>
+    <section id="b" aria-labelledby="b-title">
+      <div class="container">
+        <h2 id="b-title">Career Exploration</h2>
+        <p class="section-intro">Three security-related pathways compared on the same seven points.</p>
+        <div class="grid three">
+          <article class="card">
+            <h3>Secure Software Developer</h3>
+            <dl>
+              <dt>Job Title</dt>
+              <dd>Secure Software Developer</dd>
+              <dt>Main Responsibilities</dt>
+              <dd>Designs and builds applications with security controls from the start; reviews code; fixes vulnerabilities; checks third-party components.</dd>
+              <dt>Technical Skills</dt>
+              <dd>Java, Python, JavaScript or C#; secure coding; OWASP Top 10; authentication; API and database security; Git.</dd>
+              <dt>Personal / Professional Skills</dt>
+              <dd>Problem solving, attention to detail, teamwork, clear documentation, willingness to keep learning.</dd>
+              <dt>Relevant Qualifications / Certifications</dt>
+              <dd>Degree in computing; CompTIA Security+<sup class="cite"><a href="#ref-11" aria-label="Reference 11">[11]</a></sup>; ISC2 CSSLP later (needs work experience, or the Associate of ISC2 route)<sup class="cite"><a href="#ref-12" aria-label="Reference 12">[12]</a></sup>.</dd>
+              <dt>Possible Industries</dt>
+              <dd>Software houses, banking and fintech, e-commerce, healthcare, government.</dd>
+              <dt>Career Progression</dt>
+              <dd>Junior Developer → Secure Software Developer → Senior Developer / Security Champion → Software Security Architect.</dd>
+            </dl>
+            <p class="sources">Sources: <sup class="cite"><a href="#ref-1" aria-label="Reference 1">[1]</a><a href="#ref-6" aria-label="Reference 6">[6]</a><a href="#ref-8" aria-label="Reference 8">[8]</a></sup></p>
+          </article>
+          <article class="card">
+            <h3>Application Security Engineer</h3>
+            <dl>
+              <dt>Job Title</dt>
+              <dd>Application Security Engineer</dd>
+              <dt>Main Responsibilities</dt>
+              <dd>Performs threat modelling and security testing; reviews designs and code; guides developers on remediation; adds security checks to build pipelines.</dd>
+              <dt>Technical Skills</dt>
+              <dd>SAST, DAST and dependency scanning; Burp Suite or OWASP ZAP; CI/CD; cloud basics; scripting.</dd>
+              <dt>Personal / Professional Skills</dt>
+              <dd>Analytical thinking, communicating risk, coaching developers, prioritising work.</dd>
+              <dt>Relevant Qualifications / Certifications</dt>
+              <dd>Degree in computing or cybersecurity; Security+<sup class="cite"><a href="#ref-11" aria-label="Reference 11">[11]</a></sup>; CSSLP<sup class="cite"><a href="#ref-12" aria-label="Reference 12">[12]</a></sup>.</dd>
+              <dt>Possible Industries</dt>
+              <dd>Technology companies, finance, telecommunications, cloud providers, consultancies.</dd>
+              <dt>Career Progression</dt>
+              <dd>Developer or Junior AppSec → AppSec Engineer → Senior AppSec Engineer → AppSec Lead / Security Architect.</dd>
+            </dl>
+            <p class="sources">Sources: <sup class="cite"><a href="#ref-2" aria-label="Reference 2">[2]</a><a href="#ref-6" aria-label="Reference 6">[6]</a><a href="#ref-7" aria-label="Reference 7">[7]</a></sup></p>
+          </article>
+          <article class="card">
+            <h3>Cybersecurity Analyst / SOC Analyst</h3>
+            <dl>
+              <dt>Job Title</dt>
+              <dd>Cybersecurity Analyst / SOC Analyst</dd>
+              <dt>Main Responsibilities</dt>
+              <dd>Monitors alerts and logs; investigates suspicious activity; escalates and documents incidents; supports response and recovery.</dd>
+              <dt>Technical Skills</dt>
+              <dd>TCP/IP networking; SIEM tools; log analysis; firewalls and IDS/IPS; Windows and Linux.</dd>
+              <dt>Personal / Professional Skills</dt>
+              <dd>Calm under pressure, attention to detail, report writing, shift teamwork.</dd>
+              <dt>Relevant Qualifications / Certifications</dt>
+              <dd>Degree in IT or cybersecurity; ISC2 CC<sup class="cite"><a href="#ref-10" aria-label="Reference 10">[10]</a></sup>; Security+<sup class="cite"><a href="#ref-11" aria-label="Reference 11">[11]</a></sup>; CySA+ later (about 4 years' experience recommended)<sup class="cite"><a href="#ref-13" aria-label="Reference 13">[13]</a></sup>.</dd>
+              <dt>Possible Industries</dt>
+              <dd>Managed security providers, banks, government, telecommunications, large enterprises.</dd>
+              <dt>Career Progression</dt>
+              <dd>SOC Analyst Tier 1 → Tier 2 → Incident Responder / Threat Hunter → SOC Manager.</dd>
+            </dl>
+            <p class="sources">Sources: <sup class="cite"><a href="#ref-3" aria-label="Reference 3">[3]</a><a href="#ref-10" aria-label="Reference 10">[10]</a><a href="#ref-13" aria-label="Reference 13">[13]</a></sup></p>
+          </article>
+        </div>
+        <p class="note">Role summaries are general. Check each one against its job advertisement: <a href="#ev-4">E4</a>, <a href="#ev-5">E5</a>, <a href="#ev-6">E6</a>.</p>
+      </div>
+    </section>
+    <section id="c" aria-labelledby="c-title">
+      <div class="container">
+        <h2 id="c-title">My Selected Career and Its Relevance to Network Security</h2>
+        <p class="section-intro">My selected career is <strong>Secure Software Developer</strong>.</p>
+        <div class="grid three">
+          <article class="card">
+            <h3>Why I Selected This Career</h3>
+            <p>The thing that sparked my interest in Secure Software Developer is the enjoyment I get when a project is finally built, especially in software-related subjects such as completing class projects like websites, applications and Internet of Things (IoT) systems.</p>
+            <p>I chose Secure Software Developer instead of Application Security Engineer or SOC Analyst because I am more familiar with software development and have more basic knowledge in that area than in the other two.</p>
+          </article>
+          <article class="card">
+            <h3>Relation to My Interests</h3>
+            <p>I want to build software and also protect its users and data. The part of my web and IoT work I enjoyed most is building an IoT system that combines Arduino kits with IoT code, because the feeling of finishing the build is great and I can see something I made with my own work.</p>
+          </article>
+          <article class="card">
+            <h3>Relation to Academic Background</h3>
+            <p>My G-Halal Touch web system assignment involves seven modules and five user roles. My final year project (in progress) is an IoT gas and fire monitor with a Firebase dashboard and Telegram alerts. For these projects, I start with my own ideas and work out what needs to be done, using AI to help complete tasks while also searching websites and other resources myself for the information I need. Subjects such as programming, databases, networking, network security, distributed systems, operating systems and IoT have all supported this work.</p>
+          </article>
+        </div>
+        <article class="card highlight">
+          <h3>Where Network Security is Relevant</h3>
+          <p>Most applications exchange data over a network. A developer must assume that traffic can be intercepted, requests can be forged and exposed services will be probed. TLS, firewalls and network segmentation reduce these risks, but the application must still verify every request and protect the data it handles.</p>
+          <p>In my final year project, an ESP32 works with a Firebase dashboard and Telegram alerts over a network. Database access rules<sup class="cite"><a href="#ref-15" aria-label="Reference 15">[15]</a></sup>, stored Wi-Fi and bot credentials, and certificate checking are the areas I need to review.</p>
+        </article>
+        <h3 class="subheading">Security Responsibilities Involved</h3>
+        <div class="grid three">
+          <article class="card">
+            <h3>Secure Coding</h3>
+            <p>Validate input, use parameterised queries, encode output, handle errors safely and keep secrets out of source code.</p>
+            <p class="check"><strong>To check:</strong> Are form inputs validated on the server, and are keys kept out of the repository?</p>
+          </article>
+          <article class="card">
+            <h3>Authentication &amp; Access Control</h3>
+            <p>Hash passwords with a suitable algorithm, support multi-factor authentication, manage sessions and check permissions on the server.</p>
+            <p class="check"><strong>To check:</strong> Can any of the five G-Halal Touch roles open another role's pages?</p>
+          </article>
+          <article class="card">
+            <h3>API Security</h3>
+            <p>Authenticate callers, authorise access to each object, validate requests, limit request rates and log important events.</p>
+            <p class="check"><strong>To check:</strong> Who can read or write my project's Firebase data?<sup class="cite"><a href="#ref-15" aria-label="Reference 15">[15]</a></sup></p>
+          </article>
+          <article class="card">
+            <h3>Data Protection</h3>
+            <p>Collect only what is needed, encrypt sensitive data, restrict access and follow laws such as Malaysia's PDPA<sup class="cite"><a href="#ref-16" aria-label="Reference 16">[16]</a></sup>.</p>
+            <p class="check"><strong>To check:</strong> What personal data do my projects store, and who can see it?</p>
+          </article>
+          <article class="card">
+            <h3>Application Vulnerabilities</h3>
+            <p>Find and fix risks in the OWASP Top 10, including broken access control, injection and software supply chain failures<sup class="cite"><a href="#ref-6" aria-label="Reference 6">[6]</a></sup>.</p>
+            <p class="check"><strong>To check:</strong> Which OWASP Top 10 categories apply to G-Halal Touch?<sup class="cite"><a href="#ref-6" aria-label="Reference 6">[6]</a></sup></p>
+          </article>
+          <article class="card">
+            <h3>Secure Communication</h3>
+            <p>Use HTTPS/TLS, validate certificates and protect cookies and tokens while they are sent and stored.</p>
+            <p class="check"><strong>To check:</strong> Do my ESP32 and web pages use HTTPS and verify certificates?</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="d" aria-labelledby="d-title">
+      <div class="container">
+        <h2 id="d-title">Future Prospects and Emerging Developments</h2>
+        <div class="grid two">
+          <article class="card">
+            <h3>Development 1: Artificial Intelligence in Software Development</h3>
+            <h4>(a) How might it change the career?</h4>
+            <p>AI assistants can draft code, tests and documentation. Developers are likely to spend more time specifying, reviewing and verifying, and remain responsible for insecure code that a tool suggests. In a 2026 World Economic Forum survey, 87% of respondents named AI-related vulnerabilities as the fastest-growing cyber risk<sup class="cite"><a href="#ref-4" aria-label="Reference 4">[4]</a></sup>.</p>
+            <h4>(b) What new security knowledge or skills become important?</h4>
+            <ul>
+              <li>Critically reviewing AI-generated code</li>
+              <li>Prompt injection and other risks in AI-enabled applications</li>
+              <li>Checking suggested dependencies are genuine and maintained</li>
+              <li>Keeping confidential code and data out of unapproved AI tools</li>
+            </ul>
+            <p><strong>For me:</strong> AI helps me a lot with making notes, coding and brainstorming ideas, but there are drawbacks when I rely on it too much. Not all the information or code generated by AI is correct, and it can produce wrong answers, so whenever I use AI I check the whole system or completed project first.</p>
+          </article>
+          <article class="card">
+            <h3>Development 2: API Security &amp; Zero Trust</h3>
+            <h4>(a) How might it change the career?</h4>
+            <p>Applications increasingly depend on APIs and cloud services. Under Zero Trust, a request is not trusted just because it comes from inside the network, so developers must build verification into each service<sup class="cite"><a href="#ref-9" aria-label="Reference 9">[9]</a></sup>. Among cybersecurity professionals surveyed by ISC2, Zero Trust implementation as a skills need rose from 24% in 2025 to 27% in 2026<sup class="cite"><a href="#ref-5" aria-label="Reference 5">[5]</a></sup>.</p>
+            <h4>(b) What new security knowledge or skills become important?</h4>
+            <ul>
+              <li>OWASP API Security Top 10<sup class="cite"><a href="#ref-7" aria-label="Reference 7">[7]</a></sup></li>
+              <li>OAuth 2.0, OpenID Connect and token handling</li>
+              <li>Least privilege and service-to-service authentication</li>
+              <li>Logging and monitoring of API activity</li>
+            </ul>
+            <p><strong>For me:</strong> When I connect Firebase to my project, I usually focus only on testing that the project runs smoothly, and I often use open access settings to make building it easier. After learning about Zero Trust, I realise that every request to the database and server must be strictly verified.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="panel" role="tabpanel" id="tab-skills" aria-labelledby="tab-skills-button">
+    <nav class="container jump" aria-label="Sections in this tab">
+      <a href="#e">Skills &amp; Gaps</a>
+      <a href="#f">Development Plan</a>
+    </nav>
+    <section id="e" aria-labelledby="e-title">
+      <div class="container">
+        <h2 id="e-title">My Transferable Skills and Competency Gaps</h2>
+        <ul class="chips" aria-label="Transferable skills">
+          <li>Programming</li>
+          <li>Web development</li>
+          <li>Database design</li>
+          <li>Problem solving</li>
+          <li>Teamwork</li>
+          <li>Basic networking</li>
+          <li>Communication</li>
+          <li>Self-learning</li>
+        </ul>
+        <p class="scroll-hint">Swipe the table sideways to see all columns.</p>
+        <div class="table-wrap" tabindex="0">
+          <table>
+            <caption>Competency gap analysis</caption>
+            <thead>
+              <tr><th scope="col">Career Requirement</th><th scope="col">My Current Capability</th><th scope="col">Evidence</th><th scope="col">Gap</th><th scope="col">Improvement Needed</th></tr>
+            </thead>
+            <tbody>
+              <tr id="gap-g1">
+                <td data-label="Career Requirement"><a class="gap-id" href="#plan-g1">G1</a> Maintainable code and testing</td>
+                <td data-label="My Current Capability">Intermediate: coursework and project code</td>
+                <td data-label="Evidence"><a class="ev-link" href="#ev-1">E1 Client website</a> <a class="ev-link" href="#ev-2">E2 Class project</a></td>
+                <td data-label="Gap">No routine of automated tests or code review</td>
+                <td data-label="Improvement Needed">Add tests and review changes through pull requests</td>
+              </tr>
+              <tr id="gap-g2">
+                <td data-label="Career Requirement"><a class="gap-id" href="#plan-g2">G2</a> Secure coding (OWASP Top 10)<sup class="cite"><a href="#ref-6" aria-label="Reference 6">[6]</a></sup></td>
+                <td data-label="My Current Capability">Beginner: I have not done a code audit yet</td>
+                <td data-label="Evidence"><a class="ev-link" href="#ev-2">E2 Class project</a></td>
+                <td data-label="Gap">No structured secure code audit</td>
+                <td data-label="Improvement Needed">Audit one project and fix what is found</td>
+              </tr>
+              <tr id="gap-g3">
+                <td data-label="Career Requirement"><a class="gap-id" href="#plan-g3">G3</a> Authentication, access control and API security<sup class="cite"><a href="#ref-7" aria-label="Reference 7">[7]</a></sup></td>
+                <td data-label="My Current Capability">Basic to intermediate: project with multiple user roles and a Firebase dashboard</td>
+                <td data-label="Evidence"><a class="ev-link" href="#ev-2">E2 Class project</a> <a class="ev-link" href="#ev-3">E3 FYP</a></td>
+                <td data-label="Gap">Access control not yet tested systematically; limited token and API testing knowledge</td>
+                <td data-label="Improvement Needed">Test every role, then build a secured API</td>
+              </tr>
+              <tr id="gap-g4">
+                <td data-label="Career Requirement"><a class="gap-id" href="#plan-g4">G4</a> Network security fundamentals</td>
+                <td data-label="My Current Capability">Basic to intermediate networking</td>
+                <td data-label="Evidence"><a class="ev-link" href="#ev-3">E3 FYP</a></td>
+                <td data-label="Gap">Limited practice with TLS, access rules and traffic analysis</td>
+                <td data-label="Improvement Needed">Review project connections and complete labs</td>
+              </tr>
+              <tr id="gap-g5">
+                <td data-label="Career Requirement"><a class="gap-id" href="#plan-g5">G5</a> Security testing tools</td>
+                <td data-label="My Current Capability">None yet</td>
+                <td data-label="Evidence">Not yet available</td>
+                <td data-label="Gap">No scan or triage results to show</td>
+                <td data-label="Improvement Needed">Scan, fix and rescan one project</td>
+              </tr>
+              <tr id="gap-g6">
+                <td data-label="Career Requirement"><a class="gap-id" href="#plan-g6">G6</a> Security certification<sup class="cite"><a href="#ref-10" aria-label="Reference 10">[10]</a></sup></td>
+                <td data-label="My Current Capability">No security certification yet</td>
+                <td data-label="Evidence"><a class="ev-link" href="#ev-9">E9 Course plan</a></td>
+                <td data-label="Gap">No independent proof of security knowledge</td>
+                <td data-label="Improvement Needed">ISC2 CC first, then Security+</td>
+              </tr>
+              <tr id="gap-g7">
+                <td data-label="Career Requirement"><a class="gap-id" href="#plan-g7">G7</a> Industry experience</td>
+                <td data-label="My Current Capability">Academic and project experience</td>
+                <td data-label="Evidence"><a class="ev-link" href="#ev-1">E1 Client website</a> <a class="ev-link" href="#ev-10">E10 CV</a></td>
+                <td data-label="Gap">No formal industry experience yet</td>
+                <td data-label="Improvement Needed">Secure an internship</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Each gap number links to its action in the Development Plan.</p>
+      </div>
+    </section>
+    <section id="f" aria-labelledby="f-title">
+      <div class="container">
+        <h2 id="f-title">My Personal Career Development Plan</h2>
+        <div class="grid three">
+          <article class="card">
+            <h3>Skills to Develop</h3>
+            <p>Secure coding, authentication, API security, security testing, network security and technical writing.</p>
+          </article>
+          <article class="card">
+            <h3>Learning Activities</h3>
+            <p>OWASP guides, PortSwigger Web Security Academy labs<sup class="cite"><a href="#ref-14" aria-label="Reference 14">[14]</a></sup> and certification study.</p>
+          </article>
+          <article class="card">
+            <h3>Practical Experience</h3>
+            <p>Secure an existing project and seek an internship. I am targeting an internship around October 2027, after I finish my studies in Semester 6, at a local software development company, web agency or the IT department of a government organisation or agency.</p>
+          </article>
+          <article class="card">
+            <h3>Certifications / Courses</h3>
+            <p>ISC2 Certified in Cybersecurity (CC), then CompTIA Security+. CSSLP as a long-term goal. The CC exam fee is US$199<sup class="cite"><a href="#ref-10" aria-label="Reference 10">[10]</a></sup>. See the <a href="#references">References</a>.</p>
+          </article>
+          <article class="card">
+            <h3>Portfolio Development</h3>
+            <p>Add project write-ups, before-and-after security fixes and certificates as they are earned.</p>
+          </article>
+          <article class="card">
+            <h3>Professional Activities</h3>
+            <p>Join at least two security workshops or capture-the-flag (CTF) events by December 2027. I also plan to join the OWASP community and TryHackMe to improve my existing skills.</p>
+          </article>
+        </div>
+                <p class="scroll-hint">Swipe the table sideways to see all columns.</p>
+        <div class="table-wrap" tabindex="0">
+          <table>
+            <caption>Development timeline</caption>
+            <thead>
+              <tr><th scope="col">Goal</th><th scope="col">Action</th><th scope="col">Expected Evidence</th><th scope="col">Timeline</th></tr>
+            </thead>
+            <tbody>
+              <tr id="plan-g1">
+                <td data-label="Goal"><a class="gap-id" href="#gap-g1">G1</a> Write cleaner code</td>
+                <td data-label="Action">Practice using Git branches and test basic features (login, forms, inputs) before pushing updates</td>
+                <td data-label="Expected Evidence">GitHub commit history and simple test checklist</td>
+                <td data-label="Timeline">Jan – Feb 2027</td>
+              </tr>
+              <tr id="plan-g2">
+                <td data-label="Goal"><a class="gap-id" href="#gap-g2">G2</a> Code securely</td>
+                <td data-label="Action">Learn basic OWASP Top 10 risks (like SQL Injection and XSS) and check one class project for simple flaws</td>
+                <td data-label="Expected Evidence">Short checklist notes and fixed code screenshot</td>
+                <td data-label="Timeline">Feb – Mar 2027</td>
+              </tr>
+              <tr id="plan-g3">
+                <td data-label="Goal"><a class="gap-id" href="#gap-g3">G3</a> Secure access and APIs</td>
+                <td data-label="Action">Test all 5 user roles in G-Halal Touch to make sure normal users cannot open admin pages</td>
+                <td data-label="Expected Evidence">Screenshot of role test results</td>
+                <td data-label="Timeline">Mar – Apr 2027</td>
+              </tr>
+              <tr id="plan-g4">
+                <td data-label="Goal"><a class="gap-id" href="#gap-g4">G4</a> Secure network connections</td>
+                <td data-label="Action">Review and lock my FYP Firebase rules so only logged-in users or allowed devices can access data</td>
+                <td data-label="Expected Evidence">Before/after screenshot of Firebase rules</td>
+                <td data-label="Timeline">Apr – May 2027</td>
+              </tr>
+              <tr id="plan-g5">
+                <td data-label="Goal"><a class="gap-id" href="#gap-g5">G5</a> Use security testing tools</td>
+                <td data-label="Action">Try one beginner free tool or TryHackMe room to learn basic web security scanning</td>
+                <td data-label="Expected Evidence">Screenshot of completed room or scan result</td>
+                <td data-label="Timeline">May – Jun 2027</td>
+              </tr>
+              <tr id="plan-g6">
+                <td data-label="Goal"><a class="gap-id" href="#gap-g6">G6</a> Earn a first certification</td>
+                <td data-label="Action">Complete the free OPSWAT Academy Cybersecurity Fundamentals Associate (OCFA) course</td>
+                <td data-label="Expected Evidence">Course completion screenshot or digital badge</td>
+                <td data-label="Timeline">Jan – Feb 2027</td>
+              </tr>
+              <tr id="plan-g7">
+                <td data-label="Goal"><a class="gap-id" href="#gap-g7">G7</a> Gain industry experience</td>
+                <td data-label="Action">Finish my student CV and apply for IT support or junior developer internships</td>
+                <td data-label="Expected Evidence">Updated CV PDF and list of job applications</td>
+                <td data-label="Timeline">Jul – Oct 2027</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="panel" role="tabpanel" id="tab-reflection" aria-labelledby="tab-reflection-button">
+    <section id="g" aria-labelledby="g-title">
+      <div class="container">
+        <h2 id="g-title">Personal Reflection</h2>
+        <ol class="reflection">
+          <li class="card">
+            <h3>What I learned about my selected career</h3>
+            <p>What surprised me while researching job ads was the Junior Front End Developer advertisement from IBPO Group Berhad (job-ad-1). The job requires a lot of knowledge related to application security basics, reviewing code and forms, and how to keep user data secure.</p>
+          </li>
+          <li class="card">
+            <h3>How my understanding of network security changed</h3>
+            <p>I used to think network security was only about Wi-Fi, routers and firewalls, but I was wrong because there are many other things linked to it. For example, in my IoT project I cannot just focus on collecting data and connecting to Firebase; I also have to lock down my system so that outsiders cannot read or alter the existing data.</p>
+          </li>
+          <li class="card">
+            <h3>Which existing skills can help me enter this career</h3>
+            <p>The existing skills that help me most are the basics of web development, namely HTML, CSS, JavaScript, PHP/Laravel, and connecting to databases such as MySQL and Firebase. For example, I used these skills to complete class project assignments, including building a website and connecting IoT sensor data to a database. The proof is in E1 (client website), E2 (class project) and E3 (FYP dashboard).</p>
+          </li>
+          <li class="card">
+            <h3>My most important competency gap</h3>
+            <p>My most important gap right now is secure coding (G2). I usually finish projects with the goal of making all systems function, without checking for weaknesses in the code I built. If I keep working like this, it could lead to risks from basic attacks such as SQL injection or unauthorised access that can leak user data.</p>
+          </li>
+          <li class="card">
+            <h3>The first action I am personally committed to taking</h3>
+            <p>The first action I am committed to taking is to start the free OPSWAT Academy – Cybersecurity Fundamentals Associate (OCFA) course, and then continue with other courses in the future. I will upload my certificate as evidence with E9 when I complete it, with a target completion of February 2027.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </div>
+
+  <div class="panel" role="tabpanel" id="tab-evidence" aria-labelledby="tab-evidence-button">
+    <section id="h" aria-labelledby="h-title">
+      <div class="container">
+        <h2 id="h-title">Supporting Evidence and References</h2>
+        <p class="section-intro">Select an image to view it at full size.</p>
+        <div class="grid three">
+          <article class="card evidence" id="ev-1">
+            <a class="thumb" href="evidence/client-website.png"><img src="evidence/client-website.png" alt="Client Website Project" loading="lazy"></a>
+            <h3>E1 · Client Website Project</h3>
+            <p>My client is my mother's coworker, who wanted a website to sell frozen food. I built the website to help her sell her products online using HTML, CSS and JavaScript.</p>
+            <a class="button" href="https://inafrozen.netlify.app/" target="_blank" rel="noopener">View Live Website</a>
+          </article>
+          <article class="card evidence" id="ev-2">
+            <a class="thumb" href="evidence/class-project.png"><img src="evidence/class-project.png" alt="University Class Project" loading="lazy"></a>
+            <h3>E2 · University Class Project</h3>
+            <p>A class project where I helped build the G-Halal Touch website for lecturers and students related to halal food. It has seven modules and five user roles.</p>
+            <div class="actions" style="margin-top: auto;">
+              <a class="button" href="https://hakimitest.univ.work/ghalal/" target="_blank" rel="noopener">View Live Website</a>
+              <a class="button ghost" href="https://youtu.be/NVuNGsK1AD4" target="_blank" rel="noopener">Watch YouTube Demo</a>
+            </div>
+          </article>
+          <article class="card evidence" id="ev-3">
+            <a class="thumb" href="evidence/fyp-dashboard.png"><img src="evidence/fyp-dashboard.png" alt="Final year project dashboard" loading="lazy"></a>
+            <h3>E3 · Final Year Project: IoT Gas and Fire Monitor</h3>
+            <p>In progress: ESP32 with gas, temperature and distance sensors, a Firebase dashboard and Telegram alerts. The web dashboard is not published yet — in development. One existing security aspect is user control over my system.</p>
+          </article>
+          <article class="card evidence" id="ev-4">
+            <a class="thumb" href="evidence/job-ad-1.png"><img src="evidence/job-ad-1.png" alt="Job Ad 1: Junior Front End Developer" loading="lazy"></a>
+            <h3>E4 · Job Ad 1: Junior Front End Developer</h3>
+            <p>IBPO Group Berhad – Junior Front End Developer, posted on JobStreet Malaysia. Accessed on 17 December 2026.</p>
+            <a class="button" href="https://my.jobstreet.com/junior-security-software-engineer-jobs?jobId=96226081&amp;type=standard" target="_blank" rel="noopener">View Source</a>
+          </article>
+          <article class="card evidence" id="ev-5">
+            <a class="thumb" href="evidence/job-ad-2.png"><img src="evidence/job-ad-2.png" alt="Job Ad 2: Cyber Security Engineer" loading="lazy"></a>
+            <h3>E5 · Job Ad 2: Cyber Security Engineer</h3>
+            <p>Qumulo Sdn Bhd – Cyber Security Engineer, posted on JobStreet Malaysia. Accessed on 17 December 2026.</p>
+            <a class="button" href="https://my.jobstreet.com/security-software-engineer-jobs?jobId=96079175&amp;type=standard" target="_blank" rel="noopener">View Source</a>
+          </article>
+          <article class="card evidence" id="ev-6">
+            <a class="thumb" href="evidence/job-ad-3.png"><img src="evidence/job-ad-3.png" alt="Job Ad 3: SOC Analyst (Level 1 &amp; Level 2)" loading="lazy"></a>
+            <h3>E6 · Job Ad 3: SOC Analyst (Level 1 &amp; Level 2)</h3>
+            <p>Terraseek Sdn Bhd – SOC Analyst (Level 1 &amp; Level 2), posted on JobStreet Malaysia. Accessed on 17 December 2026.</p>
+            <a class="button" href="https://my.jobstreet.com/soc-analyst-jobs?jobId=96396607&amp;type=standard" target="_blank" rel="noopener">View Source</a>
+          </article>
+          <article class="card evidence" id="ev-7">
+            <a class="thumb" href="evidence/industry-report-1.png"><img src="evidence/industry-report-1.png" alt="Future Trend Report 1" loading="lazy"></a>
+            <h3>E7 · Future Trend Report 1</h3>
+            <p>Global Cybersecurity Outlook 2026: 87% of respondents named AI-related vulnerabilities as the fastest-growing cyber risk<sup class="cite"><a href="#ref-4" aria-label="Reference 4">[4]</a></sup>.</p>
+            <a class="button" href="https://www.weforum.org/publications/global-cybersecurity-outlook-2026" target="_blank" rel="noopener">View Source</a>
+          </article>
+          <article class="card evidence" id="ev-8">
+            <a class="thumb" href="evidence/industry-report-2.png"><img src="evidence/industry-report-2.png" alt="Future Trend Report 2" loading="lazy"></a>
+            <h3>E8 · Future Trend Report 2</h3>
+            <p>2026 ISC2 Cybersecurity Workforce Study: Zero Trust implementation as a skills need rose from 24% to 27%<sup class="cite"><a href="#ref-5" aria-label="Reference 5">[5]</a></sup>.</p>
+            <a class="button" href="https://www.isc2.org/Insights/2025/12/2025-ISC2-Cybersecurity-Workforce-Study" target="_blank" rel="noopener">View Source</a>
+          </article>
+          <article class="card evidence" id="ev-9">
+            <a class="thumb" href="evidence/course-plan.png"><img src="evidence/course-plan.png" alt="Target Course / Certification Plan" loading="lazy"></a>
+            <h3>E9 · Target Course / Certification Plan</h3>
+            <p>OPSWAT Academy – Cybersecurity Fundamentals Associate (OCFA). Target completion: February 2027 (if there are no time constraints)<sup class="cite"><a href="#ref-17" aria-label="Reference 17">[17]</a></sup>.</p>
+            <a class="button" href="https://opswatacademy.com/courses/cybersecurity-fundamentals-associate" target="_blank" rel="noopener">View Course</a>
+          </article>
+          <article class="card evidence" id="ev-10">
+            <div class="thumb pdf" aria-hidden="true">PDF</div>
+            <h3>E10 · Student CV</h3>
+            <p>My current curriculum vitae.</p>
+            <a class="button" href="evidence/cv.pdf" target="_blank" rel="noopener">Open CV PDF</a>
+          </article>
+        </div>
+        <div class="card references" id="references">
+          <h3>References</h3>
+          <ol>
+            <li id="ref-1">IBPO Group Berhad. (2026). <a href="https://my.jobstreet.com/junior-security-software-engineer-jobs?jobId=96226081&amp;type=standard" target="_blank" rel="noopener">Junior Front End Developer</a>. JobStreet Malaysia. Accessed 17 December 2026.</li>
+            <li id="ref-2">Qumulo Sdn Bhd. (2026). <a href="https://my.jobstreet.com/security-software-engineer-jobs?jobId=96079175&amp;type=standard" target="_blank" rel="noopener">Cyber Security Engineer</a>. JobStreet Malaysia. Accessed 17 December 2026.</li>
+            <li id="ref-3">Terraseek Sdn Bhd. (2026). <a href="https://my.jobstreet.com/soc-analyst-jobs?jobId=96396607&amp;type=standard" target="_blank" rel="noopener">SOC Analyst (Level 1 &amp; Level 2)</a>. JobStreet Malaysia. Accessed 17 December 2026.</li>
+            <li id="ref-4">World Economic Forum. (2026). <a href="https://www.weforum.org/publications/global-cybersecurity-outlook-2026" target="_blank" rel="noopener">Global Cybersecurity Outlook 2026</a>.</li>
+            <li id="ref-5">ISC2. (2026). <a href="https://www.isc2.org/Insights/2025/12/2025-ISC2-Cybersecurity-Workforce-Study" target="_blank" rel="noopener">2026 ISC2 Cybersecurity Workforce Study</a>.</li>
+            <li id="ref-6">OWASP Foundation. (2025). <a href="https://owasp.org/Top10/2025/" target="_blank" rel="noopener">OWASP Top 10:2025</a>.</li>
+            <li id="ref-7">OWASP Foundation. (2023). <a href="https://owasp.org/API-Security/editions/2023/en/0x11-t10/" target="_blank" rel="noopener">OWASP API Security Top 10</a>.</li>
+            <li id="ref-8">National Institute of Standards and Technology. (2022). <a href="https://csrc.nist.gov/pubs/sp/800/218/final" target="_blank" rel="noopener">SP 800-218: Secure Software Development Framework, Version 1.1</a>.</li>
+            <li id="ref-9">National Institute of Standards and Technology. (2020). <a href="https://csrc.nist.gov/pubs/sp/800/207/final" target="_blank" rel="noopener">SP 800-207: Zero Trust Architecture</a>.</li>
+            <li id="ref-10">ISC2. <a href="https://www.isc2.org/certifications/cc" target="_blank" rel="noopener">Certified in Cybersecurity (CC)</a>.</li>
+            <li id="ref-11">CompTIA. <a href="https://www.comptia.org/en-us/certifications/security/v8/" target="_blank" rel="noopener">Security+ (V8, SY0-801)</a>.</li>
+            <li id="ref-12">ISC2. <a href="https://www.isc2.org/certifications/csslp/experience-requirements" target="_blank" rel="noopener">CSSLP Experience Requirements</a>.</li>
+            <li id="ref-13">CompTIA. <a href="https://comptia.org/en-us/certifications/cybersecurity-analyst/v4" target="_blank" rel="noopener">CySA+ (V4)</a>.</li>
+            <li id="ref-14">PortSwigger. <a href="https://portswigger.net/web-security" target="_blank" rel="noopener">Web Security Academy</a>.</li>
+            <li id="ref-15">Google. <a href="https://firebase.google.com/docs/database/security" target="_blank" rel="noopener">Firebase Realtime Database Security Rules</a>.</li>
+            <li id="ref-16">Laws of Malaysia. (2024). <a href="https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2430673_BI/Act%20A1727.pdf" target="_blank" rel="noopener">Personal Data Protection (Amendment) Act 2024 (Act A1727)</a>.</li>
+            <li id="ref-17">OPSWAT Academy. <a href="https://opswatacademy.com/courses/cybersecurity-fundamentals-associate" target="_blank" rel="noopener">Cybersecurity Fundamentals Associate (OCFA)</a>.</li>
+          </ol>
+          <p class="note">Job advertisements were accessed on 17 December 2026.</p>
+        </div>
+        <div class="card declaration">
+          <h3>AI Use Declaration</h3>
+          <p>I used Claude (Anthropic) to build the page layout and code, draft the general career and security descriptions, propose the gap and action plan, and find references. The visual style is adapted from the Ethical-Hacker-Portfolio-template. I also use AI, including Gemini and Claude, to brainstorm writing ideas, help prepare the website outline and help complete the assignment. I did my own searches for sample source portfolios on GitHub and for job ads that fit me best, and I wrote my own answers in my own sentences and checked and edited the final content myself.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Muhammad Hakimi bin Hamizan · CSA30203 Special Topics in Computer Network Security</p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <script src="JAVASCRIPT/matrix.js"></script>
+  <script src="JAVASCRIPT/typing.js"></script>
+  <script src="JAVASCRIPT/tabs.js"></script>
+</body>
+</html>
